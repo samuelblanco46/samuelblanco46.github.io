@@ -1,0 +1,120 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>Boxeo & Entrenamiento Personal</title> 
+<style> 
+body {font-family: Arial, sans-serif; margin:0; background:#0f0f0f; color:white;} 
+header {display:flex; justify-content:space-between; align-items:center; padding:20px; background:#000; position:sticky; top:0; z-index:10;} 
+header img {height:50px;} 
+nav a {color:white; margin:0 15px; text-decoration:none; font-weight:bold;} 
+.hero {height:90vh; background:url('https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?q=80&w=1974&auto=format&fit=crop') center/cover no-repeat; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;} 
+.hero h1 {font-size:3rem; background:rgba(0,0,0,0.6); padding:20px;} 
+.hero p {max-width:600px; margin-top:10px;} 
+.section {padding:60px 20px; max-width:1100px; margin:auto;} 
+.grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;} 
+.card {background:#1a1a1a; padding:20px; border-radius:10px;} 
+.grid img {width:100%; border-radius:10px; transition:0.3s;} 
+.grid img:hover {transform:scale(1.05);} 
+.cta {background:#e50914; text-align:center; padding:40px; font-size:1.5rem;} 
+footer {background:#000; text-align:center; padding:20px;} 
+button {background:#e50914; border:none; padding:15px 30px; color:white; font-size:1rem; cursor:pointer; border-radius:5px;} 
+.testimonial {background:#1a1a1a; padding:20px; border-radius:10px;} 
+.list {line-height:1.8;} 
+.badge {display:inline-block; background:#e50914; padding:6px 10px; border-radius:6px; font-size:0.8rem; margin-bottom:10px;} 
+</style> 
+</head> 
+<body> 
+<header> 
+<img src="https://via.placeholder.com/150x50?text=BOXEO+LOGO" alt="Logo"> 
+<nav> 
+<a href="#">Inicio</a> 
+<a href="#por-que">Por qué nosotros</a> 
+<a href="#servicios">Servicios</a> 
+<a href="#material">Material</a> 
+<a href="#galeria">Galería</a> 
+<a href="#testimonios">Resultados</a> 
+<a href="#contacto">Contacto</a> 
+</nav> 
+</header> 
+<section class="hero"> 
+<h1>Boxeo. Disciplina. Resultados.</h1> 
+<p>Entrenamiento de boxeo en Logroño para transformar tu físico, ganar fuerza y aprender técnica real.</p> 
+<button onclick="window.location.href='#contacto'">Empieza hoy</button> 
+</section> 
+<section class="section" id="por-que"> 
+<h2>¿Por qué entrenar con nosotros?</h2> 
+<div class="grid"> 
+<div class="card"> 
+<span class="badge">RESULTADOS</span> 
+<h3>Cambios reales</h3> 
+<p>No vendemos humo. Aquí se entrena en serio y se ven resultados.</p> 
+</div> 
+<div class="card"> 
+<span class="badge">BOXEO REAL</span> 
+<h3>Técnica de verdad</h3> 
+<p>Aprende boxeo desde la base hasta nivel avanzado con metodología clara.</p> 
+</div> 
+<div class="card"> 
+<span class="badge">AMBIENTE</span> 
+<h3>Motivación constante</h3> 
+<p>Entrena en un entorno que empuja a mejorar cada día.</p> 
+</div> 
+</div> 
+</section> 
+<section class="section" id="servicios"> 
+<h2>Servicios</h2> 
+<div class="grid"> 
+<div class="card"> 
+<h3>Boxeo Personal</h3> 
+<p>Entrenamiento 1 a 1 enfocado a técnica y físico.</p> 
+</div> 
+<div class="card"> 
+<h3>Clases Grupales</h3> 
+<p>Entrena con otros y mejora más rápido.</p> 
+</div> 
+<div class="card"> 
+<h3>Preparación Física</h3> 
+<p>Fuerza, resistencia y explosividad.</p> 
+</div> 
+</div> 
+</section> 
+<section class="section" id="material"> 
+<h2>Material necesario</h2> 
+<div class="grid"> 
+<div class="card list"> 
+<h3>Imprescindible</h3> 
+<ul> 
+<li>Guantes de boxeo</li> 
+<li>Vendas</li> 
+<li>Ropa deportiva</li> 
+</ul> 
+</div> 
+<div class="card list"> 
+<h3>Recomendado</h3> 
+<ul> 
+<li>Protector bucal</li> 
+<li>Zapatillas de entrenamiento</li> 
+<li>Botella de agua</li> 
+</ul> 
+</div> 
+</div> 
+</section> 
+<section class="section" id="galeria"> 
+<h2>Entrenamientos de boxeo</h2> 
+<div class="grid"> 
+<img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1974&auto=format&fit=crop"> 
+<img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?q=80&w=1974&auto=format&fit=crop"> 
+<img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba?q=80&w=1974&auto=format&fit=crop"> 
+</div> 
+</section> 
+<section class="section" id="contacto"> 
+<h2>Contacto</h2> 
+<button onclick="window.location.href='https://wa.me/123456789'">Hablar por WhatsApp</button> 
+</section> 
+<footer> 
+<p>© 2026 Boxeo & Entrenamiento</p> 
+</footer> 
+</body> 
+</html>
